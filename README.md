@@ -20,7 +20,7 @@
 - **Auth:** Sanctum (per le API)
 
 ## Installazione e Setup
-    git clone <url-progetto>
+    git clone https://github.com/GioPetry/progetto-order-tracker
     cd progetto-order-tracker
     composer install
     npm install && npm run build
